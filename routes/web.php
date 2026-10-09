@@ -3,7 +3,7 @@
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    return view('welcome');
+    return view('pages.beranda');
 });
 
 Route::get('/hello', function (){
@@ -16,4 +16,8 @@ Route::get('/profile', function () {
 
 Route::get('/profile2', function (){
     return view ('pages.profile2');
+});
+
+Route::get('home', function (){
+    return view ('pages.home');
 });
