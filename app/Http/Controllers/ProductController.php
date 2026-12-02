@@ -9,9 +9,9 @@ class ProductController extends Controller
 {
     public function index(){
         $data_toko = [
-            'nama_toko' => 'Tulis Nama Kamu',
-            'alamat_toko' => 'Jl. Terus Jadian Kagak',
-            'status_toko' => 'Belum Pasti'
+            'nama_toko' => 'Toko Dante',
+            'alamat_toko' => 'Jl. Jalan',
+            'status_toko' => 'Tidak bisa telpon, Whatsapp saja.'
         ];
 
         // kita gunakan Eloquent ORM (Model Product dari Modul 8 & 9)
